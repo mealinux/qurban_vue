@@ -1,7 +1,8 @@
 <template>
-  <v-data-table class="data-table" :headers="headers" :items="data" :server-items-length="totalItems" :loading="loading"
-    hide-default-footer>
+  <v-data-table class="data-table" :headers="headers" :items="data" :server-items-length="totalItems" :loading="loading" noDataText="Kayıtlı Bağışçı Yok"
+    hide-default-footer> 
     <template v-slot:top>
+      <h2>Bağışçı Tablosu</h2> 
       <v-card-title class="card-title">
         <v-select density="compact" label="Filtre (Bağış Durumu)" v-model="localStatus" @update:model-value="onStatus"
           :items="statusNames"></v-select>
