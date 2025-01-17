@@ -1,0 +1,31 @@
+.donation-form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  width: 50%;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.donation-form h2 {
+  color: var(--secondary-color);
+  margin-bottom: 20px;
+}
+
+.donation-form div.phone-number {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  gap: 10px;
+}
+
+.donation-form div.phone-number .custom-select{
+  flex: 2;
+}
+
+.donation-form div.phone-number .custom-text-field{
+  flex: 7;
+}
