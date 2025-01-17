@@ -1,0 +1,13 @@
+services:
+
+  vue-app:
+    build:
+      context: .
+      dockerfile: ./dockerfiles/vue/Dockerfile
+    container_name: vue-app
+    ports:
+      - "80:3000"
+    volumes:
+      - .:/app
+      - /app/node_modules
+    command: npm run dev
